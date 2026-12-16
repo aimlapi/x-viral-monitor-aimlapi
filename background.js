@@ -21,6 +21,11 @@ const OPENAI_COMPAT_PLATFORMS = {
     baseUrl: 'https://openrouter.ai/api/v1',
     model: 'openai/gpt-4o-mini',
   },
+  aimlapi: {
+    label: 'AI/ML API',
+    baseUrl: 'https://api.aimlapi.com/v1',
+    model: 'openai/gpt-4o-mini',
+  },
   kimi: {
     label: 'Kimi / Moonshot',
     baseUrl: 'https://api.moonshot.ai/v1',
@@ -54,6 +59,7 @@ const ALLOWED_OPENAI_PREFIXES = [
   'https://api.openai.com/v1',
   'https://api.deepseek.com',
   'https://openrouter.ai/api/v1',
+  'https://api.aimlapi.com/v1',
   'https://api.moonshot.ai/v1',
   'https://api.moonshot.cn/v1',
   'https://dashscope.aliyuncs.com/compatible-mode/v1',

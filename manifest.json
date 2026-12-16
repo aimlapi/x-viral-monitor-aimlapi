@@ -12,6 +12,7 @@
     "https://api.openai.com/*",
     "https://api.deepseek.com/*",
     "https://openrouter.ai/*",
+    "https://api.aimlapi.com/*",
     "https://api.moonshot.ai/*",
     "https://api.moonshot.cn/*",
     "https://dashscope.aliyuncs.com/*",

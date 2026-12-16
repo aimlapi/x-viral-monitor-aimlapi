@@ -796,6 +796,7 @@ describe('#15 AI comment provider contract', () => {
       'https://api.openai.com/*',
       'https://api.deepseek.com/*',
       'https://openrouter.ai/*',
+      'https://api.aimlapi.com/*',
       'https://api.moonshot.ai/*',
       'https://dashscope.aliyuncs.com/*',
       'https://api.siliconflow.cn/*',
@@ -836,7 +837,7 @@ describe('#15 AI comment provider contract', () => {
       expect(popupJs).toContain(value);
       expect(backgroundJs).toContain(value);
     }
-    for (const platform of ['openai', 'deepseek', 'openrouter', 'kimi', 'qwen', 'siliconflow', 'lmstudio', 'ollamaOpenAI']) {
+    for (const platform of ['openai', 'deepseek', 'openrouter', 'aimlapi', 'kimi', 'qwen', 'siliconflow', 'lmstudio', 'ollamaOpenAI']) {
       expect(popupJs).toContain(platform);
       expect(backgroundJs).toContain(platform);
     }
